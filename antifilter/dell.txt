@@ -1,4 +1,6 @@
 www.dell.com
+95.101.202.95
+23.12.158.96
 dell.com
 e13665.x.akamaiedge.net
 2.21.189.0/24
