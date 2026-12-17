@@ -1,3 +1,6 @@
+www.dell.com
+dell.com
+e13665.x.akamaiedge.net
 2.21.189.0/24
 13.248.146.0/24
 18.173.205.0/24
