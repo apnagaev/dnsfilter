@@ -1,3 +1,14 @@
+ext-twitch.tv
+jtvnw.net
+live-video.net
+ttvnw.net
+twitch-shadow.net
+twitch.a2z.com
+twitch.tv
+twitchcdn-shadow.net
+twitchcdn.net
+twitchsvc-staging.tech
+twitchsvc.net
 3.10.17.128/25
 3.11.53.0/24
 3.29.40.64/26
