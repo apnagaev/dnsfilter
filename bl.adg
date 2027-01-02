@@ -9,7 +9,6 @@
 /7gy.*/$ctag=user_child
 /reshutka.*/$ctag=user_child
 /otvetkin.*/$ctag=user_child
-/skysmart.*/$ctag=user_child
 /xn----btbeegalms2a3a1h.*/$ctag=user_child
 ###############
 
@@ -19,6 +18,5 @@ report.appmetrica.yandex.net
 yandexadexchange.net
 mobile.yandexadexchange.net
 
-sf0.market.xiaomi.com
 sf0.market.c.mgslb.com
 dmaxt0icw4trx.cloudfront.net
