@@ -10,7 +10,6 @@
 #rutube naukanet
 84.47.168.0/20
 84.47.176.0/23
-84.47.176.0/24
 87.240.128.0/19
 #rutube
 5.143.224.0/19
@@ -462,7 +461,6 @@ vkpns.rustore.ru
 auth.vkpns.rustore.ru
 ##max
 155.212.192.0/20
-155.212.204.0/24
 max.ru
 b2bapi.max.ru
 business.max.ru
@@ -478,7 +476,6 @@ web.max.ru
 #ozon
 31.130.140.0/22
 185.73.192.0/22
-185.73.194.0/23
 finance.ozon.ru
 api.finance.ozon.ru
 pins.finance.ozon.ru
